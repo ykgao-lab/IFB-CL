@@ -1,4 +1,4 @@
-# IFB-CL: IEEE TIM Code Release
+# IFB-CL: Code Release
 
 This directory is the minimal code release for the manuscript
 "Receiver-Robust RF Fingerprinting Under Measurement Domain Shift via
