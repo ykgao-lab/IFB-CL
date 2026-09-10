@@ -1,13 +1,8 @@
 # IFB-CL: Code Release
 
 This directory is the minimal code release for the manuscript
-"Receiver-Robust RF Fingerprinting Under Measurement Domain Shift via
-Invariant Feature Bottleneck and Contrastive Learning."
-
-The release contains only the training, evaluation, preprocessing, and table
-aggregation scripts needed for the experiments retained in the final TIM
-manuscript. Raw recordings, compact datasets, checkpoints, cached files, old
-experiments, and manuscript backups are intentionally not included.
+"Reliable Specific Emitter Identification via Invariant Feature
+Bottleneck and Receiver-Exchanged Contrastive Learning."
 
 ## Layout
 
